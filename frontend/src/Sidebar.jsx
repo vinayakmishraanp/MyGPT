@@ -2,7 +2,7 @@ import React, { useEffect } from 'react'
 import "./Sidebar.css";
 import { useContext } from 'react';
 import {MyContext}  from './MyContext';
-import logo from "./assets/blacklogo.png"
+import logo from "./assets/logo.png"
 import {v1 as uuidv1} from "uuid";
 function Sidebar() {
 
